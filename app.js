@@ -920,7 +920,7 @@
     fmt(grandMonthly[7]) + ' → ' + fmt(grandMonthly[8]) + ' → ' + fmt(grandMonthly[9]) + ' 条，<b>10 月（完整月）与 9 月基本走平</b>，未再继续下探。' +
     '结构上道研中心占比由 1 月的 <b>' + shareMax.toFixed(1) + '%</b> 降至 ' + M[LAST_FULL] + ' 的 <b>' + instShare[LAST_FULL].toFixed(1) + '%</b>，' +
     '而省级 / 城市客户合计在 8 月创出全年新高 ' + fmt(monthlyTotal[7]) + ' 条后维持高位，' + M[LAST_FULL] + ' 达 ' + fmt(monthlyTotal[LAST_FULL]) + ' 条、占比 ' + (100 - instShare[LAST_FULL]).toFixed(1) + '%。' +
-    '<span class="warn">口径：道研中心 11 个月全部为实测 / 公示精确值，<b>无估算</b>（2–8 月为归档表逐段实测，9–10 月为归档 + 在线实测，10 月已为完整自然月，11 月为 11/1–11/8 共 8 天，属非完整月）。</span>';
+    '<span class="warn">口径：道研中心 12 个月全部为实测 / 公示精确值，<b>无估算</b>（2–8 月为归档表逐段实测，9–10 月为归档 + 在线实测，11 月于 2026-12-07 补齐 11/30 后转为完整自然月，12 月为 12/1–12/6 共 6 天，属非完整月）。</span>';
 
   /* ---------- 省级客户月度趋势 ---------- */
   var lineTrend = echarts.init(document.getElementById('lineTrend'));
